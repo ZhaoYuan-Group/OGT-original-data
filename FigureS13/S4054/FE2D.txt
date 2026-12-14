@@ -1,0 +1,129 @@
+1
+FE2D is initialized successfully
+P0: (1.65,28.13)
+Frame
+	Maximum value: 9688
+	Minimum value: 1
+	Average value: 3016.64
+	Median value: 2858.00
+	Maximum probability distribution: 49.44
+	Distribution count: 97
+Time (ns)
+	Maximum value: 193.00 ns
+	Minimum value: 0.00 ns
+	Average value: 60.33 ns
+	Median value: 57.16 ns
+	Maximum probability distribution: 0.99 ns
+	Distribution count: 97 ns
+P1: (1.79,28.27)
+Frame
+	Maximum value: 9976
+	Minimum value: 110
+	Average value: 6344.94
+	Median value: 6814.00
+	Maximum probability distribution: 9828.01
+	Distribution count: 99
+Time (ns)
+	Maximum value: 199.00 ns
+	Minimum value: 2.00 ns
+	Average value: 126.90 ns
+	Median value: 136.28 ns
+	Maximum probability distribution: 196.56 ns
+	Distribution count: 99 ns
+P2: (2.65,28.07)
+Frame
+	Maximum value: 10000
+	Minimum value: 2499
+	Average value: 8061.81
+	Median value: 7895.00
+	Maximum probability distribution: 7412.16
+	Distribution count: 57
+Time (ns)
+	Maximum value: 200.00 ns
+	Minimum value: 49.00 ns
+	Average value: 161.24 ns
+	Median value: 157.90 ns
+	Maximum probability distribution: 148.24 ns
+	Distribution count: 57 ns
+P(state[0]->state[0])=35.69%	P(state[0]->state[1])=8.43%	
+P(state[1]->state[0])=8.23%	P(state[1]->state[1])=47.65%
+
+2
+FE2D is initialized successfully
+P0: (1.95,28.51)
+Frame
+	Maximum value: 9831
+	Minimum value: 55
+	Average value: 3945.56
+	Median value: 3758.00
+	Maximum probability distribution: 2450.12
+	Distribution count: 96
+Time (ns)
+	Maximum value: 196.00 ns
+	Minimum value: 1.00 ns
+	Average value: 78.91 ns
+	Median value: 75.16 ns
+	Maximum probability distribution: 49.00 ns
+	Distribution count: 96 ns
+P1: (1.79,28.30)
+Frame
+	Maximum value: 10000
+	Minimum value: 25
+	Average value: 6510.23
+	Median value: 7684.00
+	Maximum probability distribution: 8453.88
+	Distribution count: 100
+Time (ns)
+	Maximum value: 200.00 ns
+	Minimum value: 0.00 ns
+	Average value: 130.20 ns
+	Median value: 153.68 ns
+	Maximum probability distribution: 169.08 ns
+	Distribution count: 100 ns
+P2: (1.79,28.41)
+Frame
+	Maximum value: 9857
+	Minimum value: 31
+	Average value: 4278.87
+	Median value: 4213.00
+	Maximum probability distribution: 1947.07
+	Distribution count: 77
+Time (ns)
+	Maximum value: 197.00 ns
+	Minimum value: 0.00 ns
+	Average value: 85.58 ns
+	Median value: 84.26 ns
+	Maximum probability distribution: 38.94 ns
+	Distribution count: 77 ns
+P3: (2.41,28.24)
+Frame
+	Maximum value: 9718
+	Minimum value: 795
+	Average value: 5854.46
+	Median value: 6751.00
+	Maximum probability distribution: 7085.72
+	Distribution count: 79
+Time (ns)
+	Maximum value: 194.00 ns
+	Minimum value: 15.00 ns
+	Average value: 117.09 ns
+	Median value: 135.02 ns
+	Maximum probability distribution: 141.71 ns
+	Distribution count: 79 ns
+P4: (0.86,28.08)
+Frame
+	Maximum value: 9994
+	Minimum value: 1
+	Average value: 696.76
+	Median value: 162.00
+	Maximum probability distribution: 50.97
+	Distribution count: 34
+Time (ns)
+	Maximum value: 199.00 ns
+	Minimum value: 0.00 ns
+	Average value: 13.94 ns
+	Median value: 3.24 ns
+	Maximum probability distribution: 1.02 ns
+	Distribution count: 34 ns
+P(state[0]->state[0])=39.64%	P(state[0]->state[1])=8.03%	
+P(state[1]->state[0])=8.03%	P(state[1]->state[1])=44.31%

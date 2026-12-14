@@ -1,0 +1,175 @@
+1
+FE2D is initialized successfully
+P0: (1.83,28.46)
+Frame
+	Maximum value: 9974
+	Minimum value: 55
+	Average value: 4851.38
+	Median value: 4847.00
+	Maximum probability distribution: 1592.44
+	Distribution count: 100
+Time (ns)
+	Maximum value: 199.00 ns
+	Minimum value: 1.00 ns
+	Average value: 97.03 ns
+	Median value: 96.94 ns
+	Maximum probability distribution: 31.85 ns
+	Distribution count: 100 ns
+P1: (1.58,29.36)
+Frame
+	Maximum value: 9995
+	Minimum value: 9663
+	Average value: 9833.17
+	Median value: 9835.00
+	Maximum probability distribution: 9704.50
+	Distribution count: 4
+Time (ns)
+	Maximum value: 199.00 ns
+	Minimum value: 193.00 ns
+	Average value: 196.66 ns
+	Median value: 196.70 ns
+	Maximum probability distribution: 194.09 ns
+	Distribution count: 4 ns
+P2: (1.07,28.09)
+Frame
+	Maximum value: 10000
+	Minimum value: 5
+	Average value: 5772.34
+	Median value: 8465.00
+	Maximum probability distribution: 54.98
+	Distribution count: 68
+Time (ns)
+	Maximum value: 200.00 ns
+	Minimum value: 0.00 ns
+	Average value: 115.45 ns
+	Median value: 169.30 ns
+	Maximum probability distribution: 1.10 ns
+	Distribution count: 68 ns
+P3: (0.82,27.91)
+Frame
+	Maximum value: 10
+	Minimum value: 1
+	Average value: 5.29
+	Median value: 4.00
+	Maximum probability distribution: 1.04
+	Distribution count: 1
+Time (ns)
+	Maximum value: 0.00 ns
+	Minimum value: 0.00 ns
+	Average value: 0.11 ns
+	Median value: 0.08 ns
+	Maximum probability distribution: 0.02 ns
+	Distribution count: 1 ns
+P4: (2.08,29.18)
+Frame
+	Maximum value: 9921
+	Minimum value: 2653
+	Average value: 7347.16
+	Median value: 7405.00
+	Maximum probability distribution: 5741.90
+	Distribution count: 5
+Time (ns)
+	Maximum value: 198.00 ns
+	Minimum value: 53.00 ns
+	Average value: 146.94 ns
+	Median value: 148.10 ns
+	Maximum probability distribution: 114.84 ns
+	Distribution count: 5 ns
+P5: (2.08,29.27)
+Frame
+	Maximum value: 9918
+	Minimum value: 9874
+	Average value: 9906.40
+	Median value: 9915.00
+	Maximum probability distribution: 9874.22
+	Distribution count: 1
+Time (ns)
+	Maximum value: 198.00 ns
+	Minimum value: 197.00 ns
+	Average value: 198.13 ns
+	Median value: 198.30 ns
+	Maximum probability distribution: 197.48 ns
+	Distribution count: 1 ns
+P6: (2.08,29.36)
+Frame
+	Maximum value: 9922
+	Minimum value: 9855
+	Average value: 9890.85
+	Median value: 9885.00
+	Maximum probability distribution: 9855.33
+	Distribution count: 1
+Time (ns)
+	Maximum value: 198.00 ns
+	Minimum value: 197.00 ns
+	Average value: 197.82 ns
+	Median value: 197.70 ns
+	Maximum probability distribution: 197.11 ns
+	Distribution count: 1 ns
+P(state[0]->state[0])=97.30%	P(state[0]->state[1])=0.45%	P(state[0]->state[2])=0.01%	
+P(state[1]->state[0])=0.34%	P(state[1]->state[1])=1.54%	P(state[1]->state[2])=0.14%	
+P(state[2]->state[0])=0.03%	P(state[2]->state[1])=0.11%	P(state[2]->state[2])=0.08%
+
+2
+FE2D is initialized successfully
+P0: (1.75,28.17)
+Frame
+	Maximum value: 10000
+	Minimum value: 14
+	Average value: 4459.95
+	Median value: 4399.00
+	Maximum probability distribution: 163.79
+	Distribution count: 100
+Time (ns)
+	Maximum value: 200.00 ns
+	Minimum value: 0.00 ns
+	Average value: 89.20 ns
+	Median value: 87.98 ns
+	Maximum probability distribution: 3.28 ns
+	Distribution count: 100 ns
+P1: (1.60,29.60)
+Frame
+	Maximum value: 9779
+	Minimum value: 8349
+	Average value: 8962.15
+	Median value: 8954.00
+	Maximum probability distribution: 8356.15
+	Distribution count: 15
+Time (ns)
+	Maximum value: 195.00 ns
+	Minimum value: 166.00 ns
+	Average value: 179.24 ns
+	Median value: 179.08 ns
+	Maximum probability distribution: 167.12 ns
+	Distribution count: 15 ns
+P2: (0.84,28.17)
+Frame
+	Maximum value: 6
+	Minimum value: 1
+	Average value: 3.50
+	Median value: 3.00
+	Maximum probability distribution: 1.02
+	Distribution count: 1
+Time (ns)
+	Maximum value: 0.00 ns
+	Minimum value: 0.00 ns
+	Average value: 0.07 ns
+	Median value: 0.06 ns
+	Maximum probability distribution: 0.02 ns
+	Distribution count: 1 ns
+P3: (0.99,28.17)
+Frame
+	Maximum value: 8138
+	Minimum value: 7
+	Average value: 3442.21
+	Median value: 3524.00
+	Maximum probability distribution: 47.66
+	Distribution count: 10
+Time (ns)
+	Maximum value: 162.00 ns
+	Minimum value: 0.00 ns
+	Average value: 68.84 ns
+	Median value: 70.48 ns
+	Maximum probability distribution: 0.95 ns
+	Distribution count: 10 ns
+P(state[0]->state[0])=87.27%	P(state[0]->state[1])=0.55%	
+P(state[1]->state[0])=0.55%	P(state[1]->state[1])=11.64%

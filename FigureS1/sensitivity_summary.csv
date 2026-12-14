@@ -1,0 +1,6 @@
+﻿Metric,Value
+Mean pairwise Spearman rho,0.8270721526535479
+Median maximum rank shift,2.0
+Largest observed rank shift,9.0
+Replicate Spearman rho,0.5272566895378449
+Normalization floor Spearman rho,0.9991067439039162

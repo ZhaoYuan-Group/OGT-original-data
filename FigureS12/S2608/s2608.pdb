@@ -1,0 +1,73 @@
+HETATM    1  C   UNK     0      84.187  64.365 -27.382  0.00  0.00           C  
+HETATM    2  O   UNK     0      84.554  65.664 -26.929  0.00  0.00           O  
+HETATM    3  C   UNK     0      85.685  65.601 -26.119  0.00  0.00           C  
+HETATM    4  C   UNK     0      86.915  65.978 -26.945  0.00  0.00           C  
+HETATM    5  C   UNK     0      85.501  66.502 -24.905  0.00  0.00           C  
+HETATM    6  O   UNK     0      85.806  64.280 -25.706  0.00  0.00           O  
+HETATM    7  C   UNK     0      85.180  63.433 -26.652  0.00  0.00           C  
+HETATM    8  C   UNK     0      84.351  62.298 -26.043  0.00  0.00           C  
+HETATM    9  C   UNK     0      82.922  62.418 -26.619  0.00  0.00           C  
+HETATM   10  C   UNK     0      81.816  61.730 -25.746  0.00  0.00           C  
+HETATM   11  C   UNK     0      80.571  61.322 -26.575  0.00  0.00           C  
+HETATM   12  C   UNK     0      79.508  60.554 -25.774  0.00  0.00           C  
+HETATM   13  F   UNK     0      79.966  59.362 -25.390  0.00  0.00           F  
+HETATM   14  C   UNK     0      79.118  61.367 -24.537  0.00  0.00           C  
+HETATM   15  C   UNK     0      77.827  61.713 -24.304  0.00  0.00           C  
+HETATM   16  C   UNK     0      77.355  62.521 -23.180  0.00  0.00           C  
+HETATM   17  O   UNK     0      76.168  62.781 -22.989  0.00  0.00           O  
+HETATM   18  C   UNK     0      78.427  63.003 -22.316  0.00  0.00           C  
+HETATM   19  C   UNK     0      79.727  62.695 -22.491  0.00  0.00           C  
+HETATM   20  C   UNK     0      80.291  61.794 -23.603  0.00  0.00           C  
+HETATM   21  C   UNK     0      80.838  60.537 -22.865  0.00  0.00           C  
+HETATM   22  C   UNK     0      81.414  62.525 -24.452  0.00  0.00           C  
+HETATM   23  F   UNK     0      82.484  62.557 -23.651  0.00  0.00           F  
+HETATM   24  C   UNK     0      81.152  64.033 -24.783  0.00  0.00           C  
+HETATM   25  O   UNK     0      79.886  64.280 -25.366  0.00  0.00           O  
+HETATM   26  C   UNK     0      82.315  64.658 -25.600  0.00  0.00           C  
+HETATM   27  C   UNK     0      82.723  63.937 -26.930  0.00  0.00           C  
+HETATM   28  C   UNK     0      81.650  64.227 -28.026  0.00  0.00           C  
+HETATM   29  H   UNK     0      79.748  65.229 -25.406  0.00  0.00           H  
+HETATM   30  C   UNK     0      84.432  64.256 -28.921  0.00  0.00           C  
+HETATM   31  O   UNK     0      85.421  64.773 -29.447  0.00  0.00           O  
+HETATM   32  C   UNK     0      83.403  63.472 -29.751  0.00  0.00           C  
+HETATM   33  O   UNK     0      84.043  62.683 -30.750  0.00  0.00           O  
+HETATM   34  C   UNK     0      82.460  60.976 -30.228  0.00  0.00           C  
+HETATM   35  C   UNK     0      83.458  61.563 -31.219  0.00  0.00           C  
+HETATM   36  O   UNK     0      83.667  61.031 -32.310  0.00  0.00           O  
+CONECT    1   30    7   27    2
+CONECT    2    1    3
+CONECT    3    2    4    5    6
+CONECT    4    3
+CONECT    5    3
+CONECT    6    3    7
+CONECT    7    1    6    8
+CONECT    8    7    9
+CONECT    9    8   27   10
+CONECT   10    9   22   11
+CONECT   11   10   12
+CONECT   12   11   13   14
+CONECT   13   12
+CONECT   14   12   20   15
+CONECT   15   14   16
+CONECT   16   15   17   18
+CONECT   17   16
+CONECT   18   16   19
+CONECT   19   18   20
+CONECT   20   14   19   21   22
+CONECT   21   20
+CONECT   22   10   20   23   24
+CONECT   23   22
+CONECT   24   22   25   26
+CONECT   25   24   29
+CONECT   26   24   27
+CONECT   27    1    9   26   28
+CONECT   28   27
+CONECT   29   25
+CONECT   30   32   31    1
+CONECT   31   30
+CONECT   32   33   30
+CONECT   33   35   32
+CONECT   34   35
+CONECT   35   34   36   33
+CONECT   36   35
+END
